@@ -1,0 +1,41 @@
+{
+  "_comment": "ILLUSTRATIVE demo users. Keys are stored as SHA-256 hashes; the plaintext demo keys are documented in the README and must be replaced for any real deployment.",
+  "keys": [
+    {
+      "user_id": "alice.support",
+      "groups": [
+        "support"
+      ],
+      "key_sha256": "a9e99ff0e3a6317a4c201ed8e7f5dff708661b4f565315a7b6800f9d8d091d0c"
+    },
+    {
+      "user_id": "bob.finance",
+      "groups": [
+        "finance"
+      ],
+      "key_sha256": "554880fc3173cb35803024dfe2846a5774b6dd6f7af7e5523324daa3933a8172"
+    },
+    {
+      "user_id": "carol.legal",
+      "groups": [
+        "legal"
+      ],
+      "key_sha256": "ec5dc107c9b9c5e2defb12863a7f7dafc849b45eec60ff612381c7dd1906a943"
+    },
+    {
+      "user_id": "dana.admin",
+      "groups": [
+        "admin"
+      ],
+      "key_sha256": "ac5bb3526d3be432ba19fb1fc0712d350c160bd2169cd24401c9fcaeaac2d860"
+    },
+    {
+      "user_id": "erin.support-finance",
+      "groups": [
+        "support",
+        "finance"
+      ],
+      "key_sha256": "a4337a592355325c21ec3c128e9707f61cf0c850b327197879d4d7d5b87035b5"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{"q":"What is the response deadline for a chargeback?","groups":["support"],"expected_doc":"SOP-001"}
+{"q":"How do I find the original transaction for a dispute?","groups":["support"],"expected_doc":"SOP-001"}
+{"q":"evidence for product not received dispute","groups":["support"],"expected_doc":"GUIDE-002"}
+{"q":"customer says they were charged twice","groups":["support"],"expected_doc":"GUIDE-002"}
+{"q":"goodwill credit limit per quarter","groups":["support"],"expected_doc":"POL-003"}
+{"q":"refund for a customer with more than one account","groups":["support"],"expected_doc":"POL-003"}
+{"q":"how to link a customer across payment and ticketing systems","groups":["support"],"expected_doc":"RUN-004"}
+{"q":"two customer ids share a card fingerprint","groups":["support"],"expected_doc":"RUN-004"}
+{"q":"ledger correction for misapplied payments","groups":["finance"],"expected_doc":"FIN-005"}
+{"q":"when must legal review a pre-arbitration case","groups":["legal"],"expected_doc":"LEG-006"}
+{"q":"what to include in an escalation note","groups":["support"],"expected_doc":"RUN-007"}
+{"q":"quarterly access review procedure","groups":["admin"],"expected_doc":"ADM-008"}
+{"q":"what is the weather tomorrow","groups":["admin"],"expected_doc":null}
+{"q":"recommend a laptop for gaming","groups":["support"],"expected_doc":null}
+{"q":"ledger correction for misapplied payments","groups":["support"],"expected_doc":"RUN-004","note":"FIN-005 is finance-only; the support-visible answer is the identity-matching runbook"}
+{"q":"when must legal review a pre-arbitration case","groups":["support"],"expected_doc":null,"note":"legal-only content"}
